@@ -4,7 +4,7 @@
 In the highly competitive e-commerce space, customer satisfaction (CSAT) plays a crucial role in customer retention and brand loyalty.
 This project focuses on predicting customer dissatisfaction using structured customer service interaction data from Flipkart.
 
-The objective is not just high accuracy, but to identify dissatisfied customers early, enabling proactive intervention and service improvement.
+The objective is not just high accuracy, but to identify dissatisfied customers early, enabling proactive intervention and continuous service improvement.
 
 🎯 Business Objective
 
@@ -16,7 +16,7 @@ Support data-driven decisions to:
 
 Improve customer service workflows
 
-Reduce churn
+Reduce customer churn
 
 Optimize agent and process performance
 
@@ -25,7 +25,6 @@ Optimize agent and process performance
 The dataset captures customer support interactions across multiple channels.
 
 Key Feature Groups
-
 Interaction Details
 
 Channel name
@@ -52,7 +51,7 @@ Target Variable
 
 CSAT Score (converted to binary)
 
-⚠️ Text-based customer remarks were intentionally excluded in this project and planned as a separate NLP-focused project.
+⚠️ Text-based customer remarks were intentionally excluded and planned as a separate NLP-focused project.
 
 ⚙️ Tech Stack & Libraries
 
@@ -86,7 +85,7 @@ Removed irrelevant and high-missing-value columns
 
 Converted date-time fields
 
-Engineered resolution time in minutes
+Engineered resolution time (in minutes)
 
 Handled missing values
 
@@ -102,7 +101,7 @@ Not Satisfied
 
 Dataset was highly imbalanced
 
-Used:
+Applied:
 
 class_weight='balanced'
 
@@ -129,7 +128,7 @@ Train–test split (80/20)
 
 Cross-validation for fair comparison
 
-F1-score used as the primary metric
+F1-score as the primary metric
 
 🏆 Final Model: XGBoost
 
@@ -146,7 +145,7 @@ Recall (Not Satisfied)	~59%
 F1 (Not Satisfied)	~0.39
 Weighted F1	~0.71
 
-📌 Accuracy dropped compared to baseline models, but recall and F1 for dissatisfied customers improved significantly, which aligns with business goals.
+📌 Accuracy dropped compared to baseline models, but recall and F1 for dissatisfied customers improved significantly, aligning better with business goals.
 
 📊 Key Business Insights
 
@@ -163,7 +162,7 @@ Installation & technician visits affect post-purchase experience
 Resolution time is critical
 Faster resolution → higher satisfaction
 
-Email channel shows higher dissatisfaction, indicating slower or weaker async support
+Email channel shows higher dissatisfaction, indicating weaker async support
 
 Team-level performance matters
 Certain supervisors and managers appear as influential features
@@ -182,7 +181,7 @@ Feature importance aligns strongly with business intuition
 
 🔍 Feature Importance Highlights
 
-Top contributing features included:
+Top contributing features include:
 
 Return requests
 
@@ -208,7 +207,7 @@ No text sentiment analysis
 
 Limited behavioral features
 
-These constraints cap model performance.
+These constraints cap overall model performance.
 
 🚀 Future Work
 
@@ -224,4 +223,4 @@ Extend to multiclass CSAT prediction (1–5)
 
 📌 Key Takeaway
 
-This project demonstrates that structured customer service data alone can meaningfully predict dissatisfaction, but significant performance gains require textual sentiment and richer behavioral features.
+Structured customer service data alone can meaningfully predict dissatisfaction, but significant performance gains require textual sentiment and richer behavioral features.
